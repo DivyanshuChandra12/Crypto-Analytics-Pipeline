@@ -28,4 +28,3 @@ Additional Components:
 - Market capitalization
 - Trading volume
 - Price changes
--
