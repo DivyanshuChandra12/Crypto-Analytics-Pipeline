@@ -28,3 +28,33 @@ Additional Components:
 - Market capitalization
 - Trading volume
 - Price changes
+
+## API Configuration
+- Provider: CoinGecko Demo API
+- Endpoint: /coins/markets
+- Currency: USD
+- Initial records: 20
+- Final monitored coins: 10
+- Polling interval: 10 minutes
+
+## Selected Fields
+- id
+- symbol
+- name
+- current_price
+- market_cap
+- market_cap_rank
+- total_volume
+- high_24h
+- low_24h
+- price_change_percentage_24h
+- last_updated
+
+## Data Format
+JSON
+
+## Authentication
+x-cg-demo-api-key header
+
+## Security
+API key must never be committed to GitHub.
